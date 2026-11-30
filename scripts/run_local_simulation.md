@@ -54,3 +54,4 @@ You can still run standalone local training without Flower:
 python -m src.client.train --config configs/client1.yaml
 python -m src.client.train --config configs/client2.yaml
 ```
+Start the server before the clients: the server waits for both clients before running the FedAvg rounds.
