@@ -14,6 +14,7 @@ federated-learning-task/
   src/client/       Client training and future Flower client entrypoints
   src/server/       Future Flower server entrypoint
   scripts/          Convenience scripts and local simulation notes
+  outputs/         Aggregated metrics and final global parameters
 ```
 
 ## Expected Data Format
