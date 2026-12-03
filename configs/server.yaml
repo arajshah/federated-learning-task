@@ -1,5 +1,6 @@
 # Config for the federated learning server: listen address, number of
 # rounds, and the minimum clients required to fit and evaluate.
+# The server waits for both clients before starting each FedAvg round.
 
 host: 127.0.0.1
 port: 8080
