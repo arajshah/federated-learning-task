@@ -1,3 +1,4 @@
+# Runtime dependencies for the Flower FedAvg prototype.
 flwr
 numpy
 pandas
