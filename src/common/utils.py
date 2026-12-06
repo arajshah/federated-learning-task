@@ -1,4 +1,5 @@
-"""Seed helpers shared by the federated-learning client and server."""
+"""Seed helpers shared by the federated-learning client and server.
+Seeds are set for Python, NumPy, and PyTorch together."""
 
 import random
 
