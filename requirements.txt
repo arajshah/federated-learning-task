@@ -1,4 +1,5 @@
 # Runtime dependencies for the Flower FedAvg prototype.
+# Covers the Flower server, the clients, data loading, and the tabular model.
 flwr
 numpy
 pandas
