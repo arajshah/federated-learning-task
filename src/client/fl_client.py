@@ -1,4 +1,5 @@
-"""Flower client for local radiomics training on tabular data."""
+"""Flower client for local radiomics training on tabular data.
+Each round it loads the global weights, trains on its local split, and returns the updated weights."""
 
 import argparse
 from pathlib import Path
