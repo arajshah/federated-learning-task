@@ -1,4 +1,5 @@
-"""Flower FedAvg server with per-round metrics logging and checkpointing."""
+"""Flower FedAvg server with per-round metrics logging and checkpointing.
+Each round it averages client updates, checkpoints the global model, and appends metrics to server_metrics.csv."""
 
 import argparse
 import csv
