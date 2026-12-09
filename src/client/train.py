@@ -1,4 +1,5 @@
-"""Local single-client training and evaluation for the radiomics model."""
+"""Local single-client training and evaluation for the radiomics model.
+Trains the shared tabular model one epoch at a time and evaluates it on the local test split."""
 
 import argparse
 from pathlib import Path
