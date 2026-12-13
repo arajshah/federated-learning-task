@@ -1,5 +1,6 @@
 # Local Federated Simulation
 
+This guide covers manual startup, automated verification, and standalone baseline training.
 This workflow runs one Flower FedAvg server and two local Flower clients on the same machine. Each client reads only its own configured CSV file.
 
 From the repository root, install dependencies:
