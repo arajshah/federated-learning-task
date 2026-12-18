@@ -2,6 +2,7 @@
 
 This guide covers manual startup, verification checks, and standalone baseline training.
 This workflow runs one Flower FedAvg server and two local Flower clients on the same machine. Each client reads only its own configured CSV file.
+Start the server first, then launch each client in its own terminal.
 
 From the repository root, install dependencies:
 
