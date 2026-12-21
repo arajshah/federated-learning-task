@@ -19,6 +19,7 @@ def make_client_dataframe(
     scale: float,
     seed: int,
 ) -> pd.DataFrame:
+    """Generate one client's synthetic features and binary targets."""
     rng = np.random.default_rng(seed)
     features = rng.normal(loc=mean_shift, scale=scale, size=(num_rows, num_features))
     weights = rng.normal(size=num_features)
