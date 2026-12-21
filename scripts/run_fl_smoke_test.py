@@ -27,6 +27,7 @@ def parse_args() -> argparse.Namespace:
 
 
 def wait_for_port(host: str, port: int, timeout_seconds: int) -> None:
+    """Wait until a TCP connection to host and port succeeds."""
     deadline = time.time() + timeout_seconds
     while time.time() < deadline:
         with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as sock:
