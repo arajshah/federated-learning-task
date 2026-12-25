@@ -1,3 +1,4 @@
+# Evaluation metrics for federated training rounds.
 """Evaluation metrics for binary classification results.
 
 Accuracy is computed from predicted probabilities at a threshold and
