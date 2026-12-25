@@ -1,3 +1,4 @@
+# Dataset loading and partitioning helpers.
 """Tabular data loading and preparation for federated training.
 
 Loads a radiomics CSV, standardizes the features, and splits it into
