@@ -1,3 +1,4 @@
+# Shared configuration loading for client and server.
 """Configuration loading for the federated learning task.
 
 Reads YAML config files into plain mappings shared by the server and
