@@ -1,3 +1,4 @@
+# Small shared utilities for training and evaluation.
 """Seed helpers shared by the federated-learning client and server.
 Seeds are set for Python, NumPy, and PyTorch together.
 A shared seed keeps client and server runs reproducible."""
