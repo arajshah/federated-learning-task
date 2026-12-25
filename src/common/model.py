@@ -1,3 +1,4 @@
+# Model definition shared by federated clients.
 """Model definitions for the federated learning task.
 
 Provides the small multilayer perceptron used for binary classification
