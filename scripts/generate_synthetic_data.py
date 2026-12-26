@@ -1,6 +1,7 @@
 # Client feature distributions differ in their means and scales.
 """Build synthetic per-client CSV datasets for the local federated
 learning simulation, one file per client with a fixed seed.
+Existing client files are kept unless --overwrite is passed.
 """
 
 import argparse
