@@ -4,6 +4,7 @@
 Provides the small multilayer perceptron used for binary classification
 on tabular features, with configurable hidden widths and dropout.
 Hidden widths and dropout are configurable.
+The perceptron is sized for tabular binary classification.
 """
 import torch
 from torch import nn
