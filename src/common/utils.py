@@ -1,6 +1,7 @@
 # Small shared utilities for training and evaluation.
 """Seed helpers shared by the federated-learning client and server.
 Seeds are set for Python, NumPy, and PyTorch together.
+CUDA seeds are set on all GPUs when CUDA is available.
 A shared seed keeps client and server runs reproducible."""
 
 import random
