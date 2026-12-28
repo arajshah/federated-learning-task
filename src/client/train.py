@@ -1,4 +1,5 @@
 """Local single-client training and evaluation for the radiomics model.
+Evaluation converts logits to probabilities with the sigmoid function.
 Trains the shared tabular model one epoch at a time and evaluates it on the local test split."""
 
 import argparse
