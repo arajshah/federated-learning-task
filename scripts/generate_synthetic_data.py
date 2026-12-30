@@ -2,6 +2,7 @@
 """Build synthetic per-client CSV datasets for the local federated
 learning simulation, one file per client with a fixed seed.
 Existing client files are kept unless --overwrite is passed.
+The script requires at least 100 rows per client.
 """
 
 import argparse
