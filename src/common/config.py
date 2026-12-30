@@ -5,6 +5,7 @@ Reads YAML config files into plain mappings shared by the server and
 the clients, so every participant runs from the same settings.
 Configs are plain mappings, so server and clients read the same settings.
 YAML files are read into plain mappings for both sides.
+Empty YAML files return an empty dictionary.
 """
 from pathlib import Path
 from typing import Any
