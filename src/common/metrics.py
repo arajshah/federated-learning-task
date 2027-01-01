@@ -5,6 +5,7 @@ Accuracy is computed from predicted probabilities at a threshold and
 ROC-AUC is reported only when both classes are present in the labels.
 The default decision threshold is 0.5.
 Predicted probabilities equal to the threshold are classified as positive.
+A combined helper returns accuracy and ROC-AUC in a dictionary.
 """
 import numpy as np
 from sklearn.metrics import accuracy_score, roc_auc_score
