@@ -2,7 +2,8 @@
 """Seed helpers shared by the federated-learning client and server.
 Seeds are set for Python, NumPy, and PyTorch together.
 CUDA seeds are set on all GPUs when CUDA is available.
-A shared seed keeps client and server runs reproducible."""
+A shared seed keeps client and server runs reproducible.
+The set_seed function accepts a single integer seed for all supported random number generators."""
 
 import random
 
