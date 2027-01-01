@@ -5,6 +5,7 @@ Loads a radiomics CSV, standardizes the features, and splits it into
 shuffled train and unshuffled test loaders with matching metadata.
 The test split is left unshuffled so results stay comparable across runs.
 The radiomics CSV is loaded and its features standardized.
+The feature scaler is fitted only on the training split.
 """
 from dataclasses import dataclass
 from pathlib import Path
